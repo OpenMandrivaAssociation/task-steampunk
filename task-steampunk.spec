@@ -1,7 +1,7 @@
 Summary:	Metapackage for various Steampunk themes, widgets etc
 Name:		task-steampunk
 Version:	3.0
-Release:	2
+Release:	3
 Group:		Graphical desktop/Other
 License:	Creative Commons Attribution-ShareAlike
 Url:		https://www.rosalinux.com
